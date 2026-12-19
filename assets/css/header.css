@@ -32,12 +32,12 @@ body{
 
 .headerDiv_1{
     height: 110px;
-
     display: flex;
-    justify-content: space-between;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: space-around;
     align-items: center;
-
-    max-width: 1200px;
+    max-width: 1300px;
     margin: 0 auto;/* Centra horizontalmente */
     padding: 0 16px;/* Respiro lateral en móviles o pantallas ajustadas */
 }
@@ -62,7 +62,7 @@ body{
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     text-decoration-line: none;
 
-    padding: 0 15px;
+    padding: 0 10px;
     font-size: 20px;
     font-weight: 700;
 }

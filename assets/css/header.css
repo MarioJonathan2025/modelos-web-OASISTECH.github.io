@@ -34,7 +34,7 @@ body{
     height: 110px;
     display: flex;
     flex-wrap: nowrap;
-    overflow-x: auto;
+
     justify-content: space-around;
     align-items: center;
     max-width: 1300px;
@@ -57,12 +57,19 @@ body{
     height: auto; /* para centrar verticalmente el logo dentro de a*/
 }
 
+.headerNav_1{
+    display: flex;
+    flex-wrap: wrap;
+    grid-column: 2;
+    gap: clamp(26px, 2vw, 40px)
+}
+
 .headerNav_a_1{
     color: rgb(106, 117, 150);
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     text-decoration-line: none;
 
-    padding: 0 10px;
+    padding: 0 5px;
     font-size: 20px;
     font-weight: 700;
 }
@@ -94,8 +101,8 @@ body{
 }
 
 .btn-search_1 svg{
-    width: 26px;
-    height: 26px;
+    width: 36px; /*TAMAÑO DE LUPA*/
+    height: 36px; /*TAMAÑO DE LUPA*/
     fill: none;
     stroke: currentColor;
     stroke-width: 2;
@@ -103,3 +110,103 @@ body{
     stroke-linejoin: round;
 }
 /*=========================================================================*/
+
+
+
+/*================================ HEADER 2 ==============================*/
+.header_2{
+    margin-top: 150px;
+    width: auto;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    /* Negro con 80% de opacidad (0.8). Cambia a 255,255,255 para blanco */
+    background-color: rgba(255, 255, 255, 0.8); 
+
+    /* Opcional: desenfoca suavemente la imagen que pasa por detrás */
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px); /* Compatibilidad con Safari */
+}
+
+.headerDiv_2{
+    height: 110px;
+    display: flex;
+    flex-wrap: nowrap;
+
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1300px;
+    margin: 0 auto;/* Centra horizontalmente */
+    padding: 0 16px;/* Respiro lateral en móviles o pantallas ajustadas */
+}
+
+.menuBar_2{
+    display: none;/* POR AHORA*/
+}
+
+.logo_img_2{
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center;     /* Centra verticalmente */
+}
+
+.logo_a_img_2{
+    width: 180px;
+    height: auto; /* para centrar verticalmente el logo dentro de a*/
+}
+
+.headerNav_2{
+    display: flex;
+    flex-wrap: wrap;
+    grid-column: 2;
+    gap: clamp(26px, 2vw, 40px)
+}
+
+.headerNav_a_2{
+    color: rgb(106, 117, 150);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-decoration-line: none;
+
+    padding: 0 5px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/*=== BOTON SEARCH LUPA SVG ===*/
+
+.btn-search_2{
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    display: inline-grid;
+    place-items: center;
+    color: #0b2a4a;
+    cursor: pointer;
+    justify-self: center;
+}
+
+.btn-search_2_svg{
+    width: 58px;
+    height: 58px;
+    border-radius: 999px;
+    color: #0b2545;
+    display: inline-grid !important;
+    place-items: center !important;
+    padding: 0 !important;
+    line-height: 1 !important;
+}
+
+.btn-search_2 svg{
+    width: 36px; /*TAMAÑO DE LUPA*/
+    height: 36px; /*TAMAÑO DE LUPA*/
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
